@@ -46,7 +46,7 @@ The agents are orchestrated by a **LangGraph** workflow, making the system modul
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/ai-equity-research-assistant.git
+git clone https://github.com/ileshchenko/simple-ai-equity-research-assistant.git
 cd ai-equity-research-assistant
 ```
 
